@@ -40,3 +40,22 @@ It also creates a backup file called `frequency.dat` with all item counts. This 
 - Code is divided into separate class files (`ItemTracker.cpp` and `.h`) for organization.  
 - Clear method names and comments make it easy to understand.  
 - Backup file creation and menu-driven design make the program adaptable for future changes.
+
+__________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+CS330 Final Project: 3D Living Room Scene
+Course: CS330
+Project: 3D Scene and Design Decisions
+Project Files: https://github.com/mohammadnaimsnhu/CS210-Portfolio/releases/tag/cs330-final-project-v1
+
+Project Summary
+For my CS330 final project I created a 3D living room scene. It includes a sofa, coffee table, television, TV stand and floor lamp. I used basic 3D shapes, textures, materials and lighting to build the scene.
+Reflection
+How I Approach Designing Software
+I approach software design by first understanding what I need to create. Then I break the project into smaller parts. In CS330 I learned how to plan a 3D scene and use shapes, textures and lighting to create objects. I can use this design process in future projects to organize my work and solve problems more effectively.
+How I Approach Developing Programs
+I develop programs by working on one part at a time. I test changes and make improvements as I go. During this project I learned how to work with 3D objects, textures, lighting and camera controls. I also learned that small changes can affect the overall scene. This experience helped me become more careful and organized when writing and improving code.
+How Computer Science Helps Me Reach My Goals
+Computer science gives me skills that I can use in different areas of technology. My experience with C++ and 3D graphics has helped me improve my programming and problem-solving skills. I plan to continue developing these skills through future courses and projects. They will also help me prepare for a career in software development.
+
