@@ -56,6 +56,9 @@ How I Approach Designing Software
 I approach software design by first understanding what I need to create. Then I break the project into smaller parts. In CS330 I learned how to plan a 3D scene and use shapes, textures and lighting to create objects. I can use this design process in future projects to organize my work and solve problems more effectively.
 How I Approach Developing Programs
 I develop programs by working on one part at a time. I test changes and make improvements as I go. During this project I learned how to work with 3D objects, textures, lighting and camera controls. I also learned that small changes can affect the overall scene. This experience helped me become more careful and organized when writing and improving code.
+
+How Computer Science Helps Me Reach My Goals
+Computer science gives me skills that I can use in different areas of technology. My experience with C++ and 3D graphics has helped me improve my programming and problem-solving skills. I plan to continue developing these skills through future courses and projects. They will also help me prepare for a career in software development.
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 
@@ -74,6 +77,5 @@ Computer scientists solve problems through technology. They develop programs and
 
 
 ---
-How Computer Science Helps Me Reach My Goals
-Computer science gives me skills that I can use in different areas of technology. My experience with C++ and 3D graphics has helped me improve my programming and problem-solving skills. I plan to continue developing these skills through future courses and projects. They will also help me prepare for a career in software development.
+
 
